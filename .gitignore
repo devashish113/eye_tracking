@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# MediaPipe model file (downloaded separately)
+*.task
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
